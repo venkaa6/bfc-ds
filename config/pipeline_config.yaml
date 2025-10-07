@@ -1,0 +1,12 @@
+# Default configuration values for the SageMaker pipeline.
+pipeline:
+  role_arn: arn:aws:iam::123456789012:role/SageMakerExecutionRole
+  base_job_prefix: dakota-outcomes
+  code_location: s3://my-bucket/dakota-outcomes/code
+  start_timestamp: "2025-08-12 00:00:00"
+  end_timestamp: "2025-10-07 00:00:00"
+  region: us-east-1
+training:
+  outcome: mispicked_pieces
+  algorithm: random_forest
+  output_s3_uri: s3://my-bucket/dakota-outcomes/artifacts
