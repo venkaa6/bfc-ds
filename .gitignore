@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+artifacts/
+*.pyc
+.DS_Store
+pipeline_definition.json

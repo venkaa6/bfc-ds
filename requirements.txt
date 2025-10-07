@@ -1,0 +1,8 @@
+boto3>=1.26
+joblib>=1.2
+numpy>=1.23
+pandas>=1.5
+psycopg2-binary>=2.9
+PyYAML>=6.0
+sagemaker>=2.194
+scikit-learn>=1.2
